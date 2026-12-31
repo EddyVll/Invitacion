@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Hero } from './components/hero/hero';
+import { Gallery } from './components/gallery/gallery';
+import { INVITATION_DATA } from './data/invitation-data';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [Hero, Gallery],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
-export class App {
-  protected readonly title = signal('Invitacion_Graduacion');
+export class AppComponent {
+  data = INVITATION_DATA;
 }

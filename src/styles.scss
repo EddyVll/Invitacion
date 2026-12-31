@@ -1,1 +1,36 @@
-/* You can add global styles to this file, and also import other style files */
+/* Fiesta de Fin de Año: negro y dorado */
+:root {
+  --oro: #d4af37;
+  --oro-claro: #f6dd8a;
+  --color-primary: var(--oro);
+  --color-text: #f8f1dc;
+  --font-title: 'Cinzel', serif;
+  --font-body: 'Poppins', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #000; color: var(--color-text); font-family: var(--font-body); min-height: 100vh; }
+h2 { font-family: var(--font-title); }
+section { padding: 2.5rem 1.5rem; text-align: center; }
+.despedida { text-align: center; padding: 1rem 1.5rem 1rem; font-family: 'Great Vibes', cursive; font-size: 2.2rem; color: var(--oro-claro); }
+
+/* Fuegos artificiales y destellos */
+.cielo { position: fixed; inset: 0; pointer-events: none; z-index: 10; overflow: hidden; }
+.fuego, .fuego::before {
+  position: absolute; width: 5px; height: 5px; border-radius: 50%; color: #f6dd8a;
+  box-shadow: 0 -60px, 30px -52px, 52px -30px, 60px 0, 52px 30px, 30px 52px,
+              0 60px, -30px 52px, -52px 30px, -60px 0, -52px -30px, -30px -52px;
+}
+.fuego { animation: estallar 2.8s ease-out infinite; opacity: 0; }
+.fuego::before { content: ''; inset: 0; transform: rotate(15deg) scale(.6); color: #fff; }
+.f1 { top: 12%; left: 10%; }
+.f2 { top: 22%; right: 10%; animation-delay: .7s; }
+.f3 { top: 62%; left: 7%; animation-delay: 1.4s; }
+.f4 { top: 78%; right: 9%; animation-delay: 2.1s; }
+@keyframes estallar {
+  0% { transform: scale(0); opacity: 1; }
+  70% { opacity: .8; }
+  100% { transform: scale(1.3); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fuego { animation: none; opacity: .3; transform: scale(.6); }
+}

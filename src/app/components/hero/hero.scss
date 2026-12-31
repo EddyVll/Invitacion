@@ -1,0 +1,28 @@
+:host { display: block; padding: 1rem; }
+
+.tarjeta {
+  position: relative; max-width: 34rem; margin: 0 auto; padding: 3rem 1.25rem; text-align: center;
+  border: 6px double var(--oro);
+  background: radial-gradient(circle at top, #2a210c, #000 65%);
+  box-shadow: 0 0 40px rgba(212, 175, 55, .25);
+}
+.tarjeta::before { content: ''; position: absolute; inset: 10px; border: 1px solid var(--oro); pointer-events: none; }
+
+.familia { letter-spacing: .05em; }
+h1 { font-family: 'Great Vibes', cursive; font-weight: 400; font-size: clamp(3.4rem, 17vw, 6rem); line-height: 1.1; color: var(--oro-claro); text-shadow: 0 0 18px rgba(212, 175, 55, .6); }
+h1 span { display: block; font-size: .55em; }
+
+.reloj { width: 9rem; margin: 1.5rem auto; display: block; fill: none; stroke: var(--oro); stroke-width: 2; stroke-linecap: round; }
+
+.anios { display: flex; justify-content: center; align-items: flex-end; gap: 1.5rem; font-family: 'Cinzel', serif; }
+.anios small { display: block; font-size: .85rem; font-family: var(--font-body); color: var(--color-text); -webkit-text-fill-color: var(--color-text); }
+.viejo { font-size: 2rem; opacity: .6; }
+.nuevo { font-size: clamp(3.2rem, 15vw, 5rem); font-weight: 700; line-height: 1.1; background: linear-gradient(#fff3b8, #d4af37, #8a6a14); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+.mensaje { margin: 1.5rem auto; max-width: 24rem; line-height: 1.7; }
+.adorno { color: var(--oro); font-size: 1.5rem; margin-bottom: 1.5rem; }
+.fecha { font-family: 'Cinzel', serif; font-size: 1.15rem; border-block: 1px solid var(--oro); padding: .6rem 0; }
+.hora { font-family: 'Cinzel', serif; font-size: 2.5rem; color: var(--oro-claro); margin: .5rem 0; }
+dl { display: flex; justify-content: center; gap: 3rem; }
+dt { color: var(--oro); font-size: .9rem; }
+dd { font-size: 1.3rem; font-family: 'Cinzel', serif; }
